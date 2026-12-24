@@ -1,0 +1,11 @@
+.venv/
+.work/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+data/
+digits.csv.gz
+hw4_nlp.ipynb
+README.txt
+*.pt
+*.pth
